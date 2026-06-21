@@ -171,7 +171,7 @@ module mmu_tb;
     //---------------------
 
     initial begin
-        $dumpfile("waveform.vcd");
+        $dumpfile("waveforms/waveform.vcd");
         $dumpvars(0, mmu_tb);
     end
 
