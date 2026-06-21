@@ -1,0 +1,261 @@
+$date
+	Mon Jun 22 00:24:15 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mmu_tb $end
+$var wire 1 ! translation_valid $end
+$var wire 1 " protection_fault $end
+$var wire 16 # physical_addr [15:0] $end
+$var wire 1 $ page_fault $end
+$var reg 1 % access_type $end
+$var reg 1 & clk $end
+$var reg 1 ' enable $end
+$var reg 1 ( rst $end
+$var reg 16 ) virtual_addr [15:0] $end
+$scope module DUT $end
+$var wire 1 % access_type $end
+$var wire 1 & clk $end
+$var wire 1 ' enable $end
+$var wire 1 ( rst $end
+$var wire 16 * virtual_addr [15:0] $end
+$var wire 1 + write_perm $end
+$var wire 8 , vpn [7:0] $end
+$var wire 1 - valid $end
+$var wire 1 . read_perm $end
+$var wire 8 / pfn [7:0] $end
+$var wire 1 0 permission_fault $end
+$var wire 8 1 offset [7:0] $end
+$var reg 1 $ page_fault $end
+$var reg 16 2 physical_addr [15:0] $end
+$var reg 1 " protection_fault $end
+$var reg 1 ! translation_valid $end
+$scope module PC $end
+$var wire 1 % access_type $end
+$var wire 1 + write_perm $end
+$var wire 1 . read_perm $end
+$var reg 1 0 protection_fault $end
+$upscope $end
+$scope module PT $end
+$var wire 8 3 vpn [7:0] $end
+$var reg 8 4 pfn [7:0] $end
+$var reg 1 . read_perm $end
+$var reg 1 - valid $end
+$var reg 1 + write_perm $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 4
+b0 3
+b0 2
+b0 1
+10
+b0 /
+0.
+0-
+b0 ,
+0+
+b0 *
+b0 )
+1(
+0'
+0&
+0%
+0$
+b0 #
+0"
+0!
+$end
+#5000
+1&
+#10000
+0&
+#15000
+1&
+#20000
+1!
+b101001000110100 #
+b101001000110100 2
+00
+0"
+b1010010 /
+b1010010 4
+1+
+1.
+1-
+b10010 ,
+b10010 3
+b110100 1
+0$
+0&
+b1001000110100 )
+b1001000110100 *
+1'
+0(
+#25000
+1&
+#30000
+0&
+#35000
+1&
+#40000
+0&
+1%
+#45000
+1&
+#50000
+0&
+#55000
+1&
+#60000
+10
+1$
+b0 /
+b0 4
+0+
+0.
+0-
+0!
+b0 #
+b0 2
+b1000000 ,
+b1000000 3
+b1 1
+0&
+0%
+b100000000000001 )
+b100000000000001 *
+#65000
+1&
+#70000
+0&
+#75000
+1&
+#80000
+1!
+b110000000010000 #
+b110000000010000 2
+00
+0"
+b1100000 /
+b1100000 4
+1.
+1-
+0$
+b100000 ,
+b100000 3
+b10000 1
+0&
+b10000000010000 )
+b10000000010000 *
+#85000
+1&
+#90000
+0&
+#95000
+1&
+#100000
+1"
+0!
+b0 #
+b0 2
+10
+0&
+1%
+#105000
+1&
+#110000
+0&
+#115000
+1&
+#120000
+1!
+b111000000000101 #
+b111000000000101 2
+00
+1+
+b1110000 /
+b1110000 4
+0.
+1-
+0"
+b110000 ,
+b110000 3
+b101 1
+0&
+b11000000000101 )
+b11000000000101 *
+#125000
+1&
+#130000
+0&
+#135000
+1&
+#140000
+1"
+0!
+b0 #
+b0 2
+10
+0&
+0%
+#145000
+1&
+#150000
+0&
+#155000
+1&
+#160000
+1!
+b1010101011111111 #
+b1010101011111111 2
+00
+1.
+b10101010 /
+b10101010 4
+1+
+1-
+0"
+b11111111 ,
+b11111111 3
+b11111111 1
+0&
+b1111111111111111 )
+b1111111111111111 *
+#165000
+1&
+#170000
+0&
+#175000
+1&
+#180000
+b1010010 /
+b1010010 4
+1+
+1.
+1-
+b10010 ,
+b10010 3
+b110100 1
+0!
+b0 #
+b0 2
+0&
+b1001000110100 )
+b1001000110100 *
+0'
+#185000
+1&
+#190000
+0&
+#195000
+1&
+#200000
+0&
